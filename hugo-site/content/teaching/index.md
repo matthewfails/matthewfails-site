@@ -20,6 +20,7 @@ Since 2017, I have organized and facilitated the Undergraduate Political Science
 - Modern Dictatorships
 - Data Analysis in Political Science, including an original service learning course in collaboration with the Oakland County Parks and Recreation Department
 - Senior Capstone in Comparative Politics: “Making American Democracy Work (Better): Lessons from Comparative Politics”
+- Senior Capstone in American Politics: “The Quality and Resilience of American Democracy”
 - Senior Capstone in Comparative Politics: “Blood Diamonds and Petro-Politics: The Resource Curse in Comparative Perspective”
 - Honors College 2070: Is Democracy Dying?
 - Honors College 206: “Bad Guys, Tyrants, and Emperors: Dictators and the Societies they Govern”
